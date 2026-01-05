@@ -1,0 +1,6 @@
+name,email,phone,state,accountType,overdueDays,balance,preferredChannel
+Ava Johnson,ava.johnson@example.com,+1-415-555-0130,CA,Credit Card,18,1240.50,sms
+Noah Patel,noah.patel@example.com,+1-212-555-0199,NY,Auto Loan,42,8920.00,voice
+Sophia Chen,sophia.chen@example.com,+1-312-555-0111,IL,Mortgage,7,215000.00,email
+Liam Garcia,liam.garcia@example.com,+1-305-555-0144,FL,Credit Card,65,2510.20,voice
+Emma Walker,emma.walker@example.com,+1-206-555-0105,WA,Personal Loan,33,5600.00,sms

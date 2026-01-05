@@ -1,0 +1,11 @@
+{
+  "doNotContactStates": ["NY"],
+  "contactWindowLocal": { "start": "09:00", "end": "20:00" },
+  "maxTouchesPerDay": 2,
+  "forbiddenPhrases": ["lawsuit", "arrest", "threat", "guarantee"],
+  "requiredDisclosure": "This is an attempt to collect a debt and any information obtained will be used for that purpose.",
+  "escalateIfOverdueDaysAtLeast": 60,
+  "allowVoice": true,
+  "allowSMS": true,
+  "allowEmail": true
+}

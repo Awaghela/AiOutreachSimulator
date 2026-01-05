@@ -1,0 +1,11 @@
+﻿name,email,phone,state,accountType,overdueDays,balance,preferredChannel
+John Doe,john.doe@email.com,14155550101,CA,consumer,15,120.5,sms
+Sarah Miller,sarah.miller@email.com,12125550123,NY,consumer,0,0,email
+Robert Chen,robert.chen@email.com,16505550188,TX,business,75,2340,voice
+Emily Johnson,emily.j@email.com,13105550987,FL,consumer,45,560.25,
+Michael Brown,michael.brown@email.com,17145550155,WA,consumer,120,4890,sms
+Priya Patel,priya.patel@email.com,14805550190,AZ,business,10,300,email
+Daniel Garcia,daniel.g@email.com,19175550144,NJ,consumer,90,1800.75,voice
+Aisha Khan,aisha.khan@email.com,16465550111,NY,consumer,25,410,
+Luis Martinez,luis.m@email.com,12135550177,CA,business,0,0,email
+Sophia Wilson,sophia.w@email.com,13055550166,IL,consumer,60,950,sms
